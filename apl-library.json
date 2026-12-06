@@ -1,0 +1,20 @@
+{
+  "name": "dora_rs",
+  "package": "dora-rs",
+  "version": "1.0.0",
+  "title": "مكتبة dora_rs — مكتبة dora للغة APL للغة APL",
+  "description": "مكتبة dora للغة APL. كلمات عربية للغة APL تلف حزمة dora.",
+  "entry": "dora_rs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dora-rs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dora_rs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dora_rs"
+}
